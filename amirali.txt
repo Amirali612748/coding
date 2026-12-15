@@ -1,0 +1,8 @@
+Hello!
+
+My name is AmirAli Abdolahi.
+
+I am learning web programming.
+I use VS Code and GitHub for my projects.
+
+I hope to become a good programmer!
